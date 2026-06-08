@@ -1,0 +1,29 @@
+{
+  "name": "@media-hub/core",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "type-check": "tsc -noEmit"
+  },
+  "dependencies": {
+    "@aws-crypto/sha256-js": "5.2.0",
+    "@aws-sdk/client-bedrock-runtime": "3.1057.0",
+    "@aws-sdk/client-dynamodb": "3.1057.0",
+    "@aws-sdk/client-s3": "3.1057.0",
+    "@aws-sdk/client-s3vectors": "3.1057.0",
+    "@aws-sdk/client-sts": "3.1057.0",
+    "@aws-sdk/credential-provider-node": "3.972.47",
+    "@aws-sdk/credential-providers": "3.1057.0",
+    "@aws-sdk/lib-dynamodb": "3.1057.0",
+    "@aws-sdk/s3-request-presigner": "3.1057.0",
+    "@smithy/signature-v4": "5.4.5",
+    "aws-jwt-verify": "5.1.1",
+    "hono": "4.12.23",
+    "zod": "3.24.2"
+  },
+  "devDependencies": {
+    "@smithy/types": "4.14.2",
+    "@types/aws-lambda": "8.10.147"
+  }
+}

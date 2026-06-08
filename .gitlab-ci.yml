@@ -1,0 +1,24 @@
+stages:
+  - test
+  - sast
+
+sast:
+  stage: sast
+include:
+  - template: Security/SAST.gitlab-ci.yml
+
+test:
+  stage: test
+  image: public.ecr.aws/docker/library/node:22-alpine
+  before_script:
+    - npm install -g bun@1.3.10
+  script:
+    - bun install --frozen-lockfile
+    - bun run validate:ci
+  cache:
+    paths:
+      - node_modules/
+      - .bun/install/cache/
+    key:
+      files:
+        - bun.lock

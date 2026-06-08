@@ -1,0 +1,40 @@
+{
+  "name": "media-hub",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "2.4.12",
+    "@tsconfig/node22": "22.0.2",
+    "@types/bun": "1.3.12",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "sst dev --stage dev",
+    "server": "cd packages/functions/api/src && bunx --bun run index.ts",
+    "format": "bunx biome format --write ./infra ./packages/core ./packages/functions ./packages/web ./tests",
+    "lint": "bunx biome lint --write ./infra ./packages/core ./packages/functions ./packages/web ./tests",
+    "lint:check": "bunx biome check ./infra ./packages/core ./packages/functions ./packages/web ./tests",
+    "type-check": "bun run --filter '*' type-check && tsc --project tests/tsconfig.json --noEmit",
+    "type-check:ci": "bun run --filter '*' type-check",
+    "validate": "bun run type-check && bun run lint:check",
+    "validate:ci": "bun run type-check:ci && bun run lint:check",
+    "licenses": "npx generate-license-file --input package.json --output third-party-licenses.txt --overwrite"
+  },
+  "dependencies": {
+    "@media-hub/api": "*",
+    "@media-hub/core": "*",
+    "ipaddr.js": "2.3.0",
+    "sst": "4.15.2"
+  },
+  "workspaces": [
+    "packages/core/**",
+    "packages/functions/**",
+    "packages/web/**"
+  ],
+  "resolutions": {
+    "@smithy/types": "4.14.2",
+    "js-cookie": "3.0.8"
+  }
+}

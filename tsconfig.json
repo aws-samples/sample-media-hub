@@ -1,0 +1,29 @@
+{
+  "extends": "./tsconfig.node.json",
+  "compileOnSave": true,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "resolveJsonModule": true,
+    "paths": {
+      "@media-hub/core/*": ["./packages/core/*"],
+      "@media-hub/functions/*": ["./packages/functions/*"],
+      "@media-hub/web/*": ["./packages/web/*"]
+    }
+  },
+  "include": [
+    "sst.config.ts",
+    "sst-env.d.ts",
+    "stages.config.ts",
+    "infra/**/*",
+    "tests/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "build",
+    "packages/web/dist",
+    ".sst",
+    "**/node_modules",
+    "**/dist"
+  ]
+}

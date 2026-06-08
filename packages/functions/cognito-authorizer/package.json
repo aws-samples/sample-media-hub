@@ -1,0 +1,10 @@
+{
+  "name": "@media-hub/cognito",
+  "type": "module",
+  "dependencies": {
+    "aws-lambda": "1.0.7"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "8.10.148"
+  }
+}

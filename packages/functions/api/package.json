@@ -1,0 +1,21 @@
+{
+  "name": "@media-hub/api",
+  "version": "0.0.1",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@scalar/hono-api-reference": "0.10.19",
+    "@types/aws-lambda": "8.10.148"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3vectors": "3.1057.0",
+    "@media-hub/core": "*",
+    "@hono/node-server": "2.0.4",
+    "@hono/zod-validator": "0.7.0",
+    "aws-lambda": "1.0.7",
+    "hono": "4.12.23",
+    "hono-openapi": "0.4.8",
+    "zod-openapi": "4.2.4",
+    "zod": "3.24.2"
+  }
+}

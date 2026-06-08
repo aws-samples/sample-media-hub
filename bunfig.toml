@@ -1,0 +1,12 @@
+telemetry = false
+env = false
+
+[install]
+# Only install package versions published at least 3 days ago
+minimumReleaseAge = 259200
+auto = "disable"
+ignoreScripts = true
+linker = "isolated"
+
+[install.security]
+# scanner = "@socketsecurity/bun-security-scanner"

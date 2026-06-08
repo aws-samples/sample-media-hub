@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable", "ES2021.String"],
+    "skipLibCheck": true,
+    "plugins": [{ "name": "@vue/typescript-plugin" }],
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "preserve",
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "allowJs": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@media-hub/core/*": ["../core/*"],
+      "@media-hub/functions/*": ["../functions/*"]
+    }
+  },
+  "include": ["vite.config.ts", "src/**/*"]
+}
