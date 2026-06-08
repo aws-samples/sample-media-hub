@@ -6,6 +6,13 @@
 
 MediaHub is a serverless media management platform built on AWS that solves the challenge of implementing semantic search, AI-powered content analysis, and interactive features for video content. The platform enables users to store, organize, and search videos using vector embeddings, automatically extract metadata, generate quizzes and timelines, and interact with video content through "Ask AI" conversational capabilities powered by Amazon Bedrock. This sample demonstrates the integration of S3 Vectors for semantic search, Amazon Bedrock for AI embeddings and content generation, and serverless architecture patterns using SST/Pulumi.
 
+## Disclaimer
+`
+This sample code is provided for demonstration and educational purposes only and
+is not intended for production use. Review the architecture and code against your
+own security and compliance requirements, and update dependencies to address any
+known vulnerabilities before any production use.
+
 ## Architecture
 
 ![Architecture](docs/architecture/MediaHub.png)
