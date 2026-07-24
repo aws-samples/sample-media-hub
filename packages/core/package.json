@@ -19,7 +19,7 @@
     "@aws-sdk/s3-request-presigner": "3.1057.0",
     "@smithy/signature-v4": "5.4.5",
     "aws-jwt-verify": "5.1.1",
-    "hono": "4.12.23",
+    "hono": "4.12.27",
     "zod": "3.24.2"
   },
   "devDependencies": {
